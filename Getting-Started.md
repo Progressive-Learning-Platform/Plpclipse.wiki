@@ -10,3 +10,5 @@ To start **contributing** to the Plpclipse project, you may need a bit more. If 
 2. Plpclipse plugin. You can find the download link here.
 
 ## Building the Project
+
+1. FILL ME WITH DATA!!!
