@@ -3,7 +3,7 @@
 To start **contributing** to the Plpclipse project, you'll need the following:
 
 1. Eclipse. Plpclipse is built upon eclipse. You can find the download link [here](http://download.eclipse.org/eclipse/downloads/drops4/R-4.4.2-201502041700/).
-2. Plpclipse plugin. You can find the download link [here](https://github.com/Progressive-Learning-Platform/Plpclipse.git).
+2. Plpclipse plugin. You can find the download link [here](https://github.com/Progressive-Learning-Platform/Plpclipse.git) (Clone link for Github).
 
 ## Getting Setup in Eclipse
 
