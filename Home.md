@@ -8,6 +8,7 @@ More information about PLP can be found [here](https://plp.asu.edu/). Specifics 
 
 ## What is Plpclipse?
 
+Plpclipse is a plugin to edit and run PLP code in the popular IDE Eclipse.
 
 ## How Do I Start?
 
